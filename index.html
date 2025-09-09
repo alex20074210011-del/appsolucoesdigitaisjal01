@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<he>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quem sou eu!">
+    <meta name="keywords" content="jose alex">
+    <meta name="author" content="Jose Alex Leal Bezerra">
+    <title> Quem sou eu! </title>
+    <link rel="manifest" href="manifest.json">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #e6e0e0;
+    }
+        .header {
+            width: 100%;
+            background-color: #add8e6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 80px; /* altura controlada */
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            position: relative;
+
+        }
+        .header h1 {
+            margin: 0;
+            color: rgb(7, 7, 7);
+            font-size: 2rem;
+        }
+        .conteudo {
+            max-width: 1400px;
+            margin: 30px auto;
+            padding: 0 32px;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        @media (max-width: 600px) {
+            .conteudo {
+                padding: 0 12px;
+            }
+        }
+    </style>
+
+</head>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+<body>
+
+    <div class="header">
+        <h1> Olá, eu sou o Jose Alex! </h1>
+    </div>
+
+    <div class="conteudo">
+        
+        <h2> Quem sou eu? </h2>
+
+        <p>
+            Eu sou um estudante de programação, acadêmico de 
+            Engenharia de Software e Análise e Desenvolvimento de Sistemas. 
+            No momento, estou focado em aprender HTML, CSS e JavaScript
+            para construir sites e aplicativos web.
+        </p>
+
+        <a href="https://linkedin.com/in/alex20074210011/" target="_blank"> Meu LinkedIn </a>
+
+        <h2> Quais as minhas metas para este ano? </h2>
+
+        <ul>
+            <li> Fazer um site com HTML </li>
+            <li> Fazer um site com CSS </li>
+            <li> Fazer um site com JavaScript </li>
+        </ul>
+
+        <h2> Quem eu gostaria que estivesse no meu site? </h2>
+
+        <ol> 
+        
+            <li> Minha mãe </li>
+            <li> Meus amigos </li>
+            <li> Meus professores </li>
+            <li> Meus colegas de curso </li>
+        
+        </ol>
+
+        <img src="./JAlex 01.jpg" height="300px">
+
+    </div>
+
+</body>
+
+</html>
